@@ -1,3 +1,8 @@
+### Links and Resources
+* [Authentication for the Databricks CLI](https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/authentication)
+
+***
+
 ### Commands
 
 The below command configures the authentication for a Databricks workspace under the DEFAULT profile.
