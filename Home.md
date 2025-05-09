@@ -4,6 +4,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 
 ### Databricks CLI
 * [Databricks CLI Workspace Configuration](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Databricks-CLI-Workspace-Configuration)
+* [Databricks CLI Demo](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Databricks-CLI-Demo)
 
 ### Getting Started with Databricks Asset Bundles
 
