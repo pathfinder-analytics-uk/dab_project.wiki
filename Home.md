@@ -2,6 +2,8 @@ Welcome to the CI/CD with Databricks (Udemy Course) wiki!
 
 Each page contains the code snippets used in the project files in the `dab_project`.
 
+***
+
 ### Databricks CLI
 * [Databricks CLI Workspace Configuration](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Databricks-CLI-Workspace-Configuration)
 * [Databricks CLI Demo](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Databricks-CLI-Demo)
