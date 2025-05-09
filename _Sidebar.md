@@ -1,4 +1,5 @@
 ## Databricks CLI
+* [Databricks CLI Workspace Configuration](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Databricks-CLI-Workspace-Configuration)
 
 ## Getting Started with Databricks Asset Bundles
 
