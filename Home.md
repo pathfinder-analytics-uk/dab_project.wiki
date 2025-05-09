@@ -1,3 +1,25 @@
 Welcome to the CI/CD with Databricks (Udemy Course) wiki!
 
 Each page contains the code snippets used in the project files in the `dab_project`.
+
+### Databricks CLI
+* [Databricks CLI Workspace Configuration](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Databricks-CLI-Workspace-Configuration)
+
+### Getting Started with Databricks Asset Bundles
+
+### Citibike Project Set Up
+
+### Notebook Tasks and Variables with DAB
+
+### Python Script Tasks with DAB
+
+### Distributing your Reusable Code as a Wheel
+
+### Delta Live Table Pipelines with DAB
+
+### Local SparkSession Development and Testing
+
+### End to End CI/CD Workflows with DAB and GitHub
+
+
+
