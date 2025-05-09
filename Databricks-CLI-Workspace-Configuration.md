@@ -1,5 +1,5 @@
 ### Commands
 
 ```shell
-databricks -h
+databricks configure --host [enter your workspace url] --profile DEFAULT
 ``` 
