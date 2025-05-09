@@ -1,0 +1,5 @@
+### Commands
+
+```shell
+databricks -h
+``` 
