@@ -12,6 +12,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Initialising our Bundle Project](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Initialising-our-Bundle-Project)
 * [Validating and Deploying the Bundle](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Validating-and-Deploying-the-Bundle)
 * [Deploying your Bundle to Different Targets](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Deploying-your-Bundle-to-Different-Targets)
+* [Simple Workflow Job Demo and Deployment Modes](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Simple-Workflow-Job-Demo-and-Deployment-Modes)
 
 ### Citibike Project Set Up
 
