@@ -23,7 +23,7 @@ databricks bundle deploy
 The below command deploys the bundle to the TEST target
 
 ```shell
-databricks bundle deploy -t prod
+databricks bundle deploy -t test
 ``` 
 
 ### Project Files
