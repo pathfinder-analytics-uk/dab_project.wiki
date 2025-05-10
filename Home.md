@@ -10,6 +10,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 
 ### Getting Started with Databricks Asset Bundles
 * [Initialising our Bundle Project](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Initialising-our-Bundle-Project)
+* [Validating and Deploying the Bundle](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Validating-and-Deploying-the-Bundle)
 
 ### Citibike Project Set Up
 
