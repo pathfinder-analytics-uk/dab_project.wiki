@@ -13,5 +13,5 @@ databricks bundle destroy
 Destroying the bundle in test
 
 ```shell
-databricks bundle destroy -t TEST
+databricks bundle destroy -t test
 ```
