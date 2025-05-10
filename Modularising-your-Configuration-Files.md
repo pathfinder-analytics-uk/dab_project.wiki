@@ -55,5 +55,5 @@ databricks bundle deploy
 ```
 
 ```shell
-databricks bundle deploy -t TEST
+databricks bundle deploy -t test
 ```
