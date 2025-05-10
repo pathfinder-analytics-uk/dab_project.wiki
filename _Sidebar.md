@@ -7,6 +7,7 @@
 * [Validating and Deploying the Bundle](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Validating-and-Deploying-the-Bundle)
 * [Deploying your Bundle to Different Targets](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Deploying-your-Bundle-to-Different-Targets)
 * [Simple Workflow Job Demo and Deployment Modes](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Simple-Workflow-Job-Demo-and-Deployment-Modes)
+* [Modularising your Configuration Files](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Modularising-your-Configuration-Files)
 
 ## Citibike Project Set Up
 
