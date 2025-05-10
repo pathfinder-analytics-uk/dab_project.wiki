@@ -20,10 +20,10 @@ The below command deploys the bundle to the default target
 databricks bundle deploy
 ``` 
 
-The below command deploys the bundle to the TEST target
+The below command deploys the bundle to the TEST profile
 
 ```shell
-databricks bundle deploy -t test
+databricks bundle deploy -t prod
 ``` 
 
 ### Project Files
