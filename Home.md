@@ -16,6 +16,9 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Modularising your Configuration Files](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Modularising-your-Configuration-Files)
 * [Destroying a Bundle](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Destorying-a-Bundle)
 
+### Set Up for Local Development
+* [Installing Databricks Connect](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Installing-Databricks-Connect)
+
 ### Citibike Project Set Up
 
 ### Notebook Tasks and Variables with DAB
