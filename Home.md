@@ -18,6 +18,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 
 ### Set Up for Local Development
 * [Installing Databricks Connect](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Installing-Databricks-Connect)
+* [Creating a DatabricksSession to Run Scripts on the Terminal](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Creating-a-DatabricksSession-to-Run-Scripts-on-the-Terminal)
 
 ### Citibike Project Set Up
 
