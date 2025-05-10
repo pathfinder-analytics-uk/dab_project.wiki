@@ -14,6 +14,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Deploying your Bundle to Different Targets](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Deploying-your-Bundle-to-Different-Targets)
 * [Simple Workflow Job Demo and Deployment Modes](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Simple-Workflow-Job-Demo-and-Deployment-Modes)
 * [Modularising your Configuration Files](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Modularising-your-Configuration-Files)
+* [Destroying a Bundle](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Destorying-a-Bundle)
 
 ### Citibike Project Set Up
 
