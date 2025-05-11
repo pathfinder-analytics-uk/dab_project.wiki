@@ -25,6 +25,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Silver Notebook Walkthrough](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Silver-Notebook-Walkthough)
 * [Gold Layer Notebooks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Gold-Layer-Notebooks)
 * [Local Module Imports in Databricks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Local-Module-Imports-in-Databricks)
+* [Configuring, Deploying and Running the ETL Job](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Configuring,-Deploying-and-Running-the-ETL-Job)
 
 ### Python Script Tasks with DAB
 
