@@ -1,6 +1,6 @@
 ### Project Code
 
-> notebooks/02_bronze_citibike.ipynb
+> citibike_etl/notebooks/02_silver/02_bronze_citibike.ipynb
 ```python
 from citibike.citibike_utils import get_trip_duration_mins
 from utils.datetime_utils import timestamp_to_date_col
