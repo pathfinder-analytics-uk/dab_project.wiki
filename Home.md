@@ -29,6 +29,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Configuring Base Parameters for our Notebook Tasks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Configuring-Base-Parameters-for-our-Notebook-Tasks)
 * [Regular Variables with Manual Override](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Regular-Variables-with-Manual-Override)
 * [Regular Variables with Target Override](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Regular-Variables-with-Target-Override)
+* [Complex Variables](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Complex-Variables)
 
 ### Python Script Tasks with DAB
 
