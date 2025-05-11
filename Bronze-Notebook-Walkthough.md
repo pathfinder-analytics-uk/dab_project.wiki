@@ -5,7 +5,7 @@
 
 ### Project Code
 
-> citibike_etl/notebooks/01_bronze/01_bronze_citibike.ipynb
+> ## citibike_etl/notebooks/01_bronze/01_bronze_citibike.ipynb
 
 ```python
 from pyspark.sql.types import StructType, StructField, StringType, DecimalType, TimestampType
