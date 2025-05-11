@@ -1,6 +1,6 @@
 ### Project Code
 
-> resources/citibike_etl_pipeline_nb.job.yml
+> ## resources/citibike_etl_pipeline_nb.job.yml
 ```yml
 resources:
   jobs:
