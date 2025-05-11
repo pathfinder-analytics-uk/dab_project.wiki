@@ -1,6 +1,6 @@
 ### Project Code
 
-> notebooks/03_gold_citibike_daily_ride_summary
+> citibike_etl/notebooks/03_gold/03_gold_citibike_daily_ride_summary
 
 ```python
 from pyspark.sql.functions import max, min, avg, count, round
@@ -27,7 +27,7 @@ df.write.\
 ```
 
 
-> notebooks/03_gold_citibike_daily_station_performance
+> citibike_etl/notebooks/03_gold/03_gold_citibike_daily_station_performance
 
 ```python
 from pyspark.sql.functions import avg, count, round
