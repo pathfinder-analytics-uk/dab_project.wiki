@@ -20,9 +20,8 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Installing Databricks Connect](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Installing-Databricks-Connect)
 * [Creating a DatabricksSession to Run Scripts on the Terminal](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Creating-a-DatabricksSession-to-Run-Scripts-on-the-Terminal)
 
-### Citibike Project Set Up
-
 ### Notebook Tasks and Variables with DAB
+* [Bronze Notebook Walkthrough](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Bronze-Notebook-Walkthough)
 
 ### Python Script Tasks with DAB
 
