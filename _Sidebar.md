@@ -16,6 +16,7 @@
 
 ## Notebook Tasks and Variables with DAB
 * [Bronze Notebook Walkthrough](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Bronze-Notebook-Walkthough)
+* [Silver Notebook Walkthrough](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Silver-Notebook-Walkthough)
 
 ## Python Script Tasks with DAB
 
