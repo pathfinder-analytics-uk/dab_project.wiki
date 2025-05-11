@@ -27,6 +27,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Local Module Imports in Databricks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Local-Module-Imports-in-Databricks)
 * [Configuring, Deploying and Running the ETL Job](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Configuring,-Deploying-and-Running-the-ETL-Job)
 * [Configuring Base Parameters for our Notebook Tasks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Configuring-Base-Parameters-for-our-Notebook-Tasks)
+* [Regular Variables with Manual Override](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Regular-Variables-with-Manual-Override)
 
 ### Python Script Tasks with DAB
 
