@@ -1,6 +1,6 @@
 ### Project Code
 
-> citibike_etl/notebooks/02_silver/02_silver_citibike.ipynb
+> ## citibike_etl/notebooks/02_silver/02_silver_citibike.ipynb
 
 ```python
 import os
