@@ -31,6 +31,7 @@
 ## Distributing your Reusable Code as a Wheel
 * [Creating a Python Wheel (.whl)](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Creating-a-Python-Wheel-(.whl))
 * [Installing Wheel Packages in Your Databricks Jobs](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Installing-Wheel-Packages-in-Your-Databricks-Jobs)
+* [Python Wheel Task](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Python-Wheel-Task)
 
 ## Delta Live Table Pipelines with DAB
 
