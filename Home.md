@@ -40,6 +40,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Python Wheel Task](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Python-Wheel-Task)
 
 ### Delta Live Table Pipelines with DAB
+* [DLT Pipeline Source Notebooks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/DLT-Pipeline-Source-Notebooks)
 
 ### Local SparkSession Development and Testing
 
