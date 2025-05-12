@@ -1,5 +1,16 @@
 ### Project Code
 
+> ## src/dab_project/main.py
+
+```python
+def main():
+    print("This is a no-op function")
+```
+> ## src/dab_project/__ init __.py
+
+```python
+```
+
 > ## setup.py
 
 ```python
