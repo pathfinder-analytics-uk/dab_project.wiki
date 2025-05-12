@@ -32,6 +32,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Complex Variables](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Complex-Variables)
 
 ### Python Script Tasks with DAB
+[Walkthrough of Refactored Code](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Walkthrough-of-Refactored-Code)
 
 ### Distributing your Reusable Code as a Wheel
 
