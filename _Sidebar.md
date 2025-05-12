@@ -17,7 +17,7 @@
 ## Notebook Tasks and Variables with DAB
 * [Bronze Notebook Walkthrough](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Bronze-Notebook-Walkthough)
 * [Silver Notebook Walkthrough](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Silver-Notebook-Walkthough)
-* [Gold Layer Notebooks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Gold-Layer-Notebooks)
+* [Gold Notebook Walkthrough](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Gold-Notebook-Walkthrough)
 * [Local Module Imports in Databricks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Local-Module-Imports-in-Databricks)
 * [Configuring, Deploying and Running the ETL Job](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Configuring,-Deploying-and-Running-the-ETL-Job)
 * [Configuring Base Parameters for our Notebook Tasks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Configuring-Base-Parameters-for-our-Notebook-Tasks)
