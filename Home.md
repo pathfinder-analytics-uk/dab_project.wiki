@@ -35,6 +35,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Walkthrough of Refactored Code](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Walkthrough-of-Refactored-Code)
 
 ### Distributing your Reusable Code as a Wheel
+* [Creating a Python Wheel (.whl)](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Creating-a-Python-Wheel-(.whl))
 
 ### Delta Live Table Pipelines with DAB
 
