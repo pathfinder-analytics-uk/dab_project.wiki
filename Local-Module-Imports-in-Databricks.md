@@ -14,8 +14,8 @@ sys.path.append(project_root)
 ```
 
 ```python
-from citibike.citibike_utils import get_trip_duration_mins
-from utils.datetime_utils import timestamp_to_date_col
+from src.citibike.citibike_utils import get_trip_duration_mins
+from src.utils.datetime_utils import timestamp_to_date_col
 from pyspark.sql.functions import create_map, lit
 ```
 ```python
