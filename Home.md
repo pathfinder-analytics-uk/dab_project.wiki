@@ -36,6 +36,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 
 ### Distributing your Reusable Code as a Wheel
 * [Creating a Python Wheel (.whl)](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Creating-a-Python-Wheel-(.whl))
+* [Configuring Wheel Libraries in Databricks Jobs](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Configuring-Wheel-Libraries-in-Databricks-Jobs)
 
 ### Delta Live Table Pipelines with DAB
 
