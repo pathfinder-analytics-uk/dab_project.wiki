@@ -17,6 +17,8 @@ sys.path.append(project_root)
 from citibike.citibike_utils import get_trip_duration_mins
 from utils.datetime_utils import timestamp_to_date_col
 from pyspark.sql.functions import create_map, lit
+```
+```python
 df = spark.read.table("citibike_dev.01_bronze.jc_citibike")
 df = get_trip_duration_mins(spark, df, "started_at", "ended_at", "trip_duration_mins")
 df = timestamp_to_date_col(spark, df, "started_at", "trip_start_date")
