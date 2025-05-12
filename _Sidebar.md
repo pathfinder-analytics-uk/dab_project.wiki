@@ -35,6 +35,7 @@
 
 ## Delta Live Table Pipelines with DAB
 * [DLT Pipeline Source Notebooks](https://github.com/pathfinder-analytics-uk/dab_project/wiki/DLT-Pipeline-Source-Notebooks)
+* [Configuring the DLT Pipeline](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Configuring-the-DLT-Pipeline)
 
 ## Local SparkSession Development and Testing
 
