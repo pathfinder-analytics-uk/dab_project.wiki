@@ -103,8 +103,12 @@ df.write.\
 > ## citibike_etl/scripts/02_silver/02_silver_citibike.py
 
 ```python
+import os
 import sys
 
+current_dir = os.getcwd()
+project_root = os.path.abspath(os.path.join(current_dir, "..", "..", ".."))
+sys.path.append(project_root)
 
 from citibike.citibike_utils import get_trip_duration_mins
 from utils.datetime_utils import timestamp_to_date_col
