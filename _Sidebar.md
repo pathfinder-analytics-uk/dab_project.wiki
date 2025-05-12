@@ -29,6 +29,7 @@
 * [Walkthrough of Refactored Code](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Walkthrough-of-Refactored-Code)
 
 ## Distributing your Reusable Code as a Wheel
+* [Creating a Python Wheel (.whl)](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Creating-a-Python-Wheel-(.whl))
 
 ## Delta Live Table Pipelines with DAB
 
