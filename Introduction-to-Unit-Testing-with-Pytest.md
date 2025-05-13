@@ -29,9 +29,6 @@ Windows
 
 #### Installing Pytest (activate the venv_pyspark environment)
 
-The below commands create a virtual environment.
-
-MacOS/Linux
 ```zsh
 pip install pytest
 ```
