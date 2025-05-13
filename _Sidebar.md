@@ -38,6 +38,7 @@
 * [Configuring the DLT Pipeline](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Configuring-the-DLT-Pipeline)
 
 ## Local SparkSession Development and Testing
+* [Local SparkSession](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Local-SparkSession)
 
 ## End to End CI/CD Workflows with DAB and GitHub
 
