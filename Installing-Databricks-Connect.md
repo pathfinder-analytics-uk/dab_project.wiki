@@ -39,7 +39,6 @@ The below commands activates a virtual environment.
 
 Install the same version as your remote Databricks Runtime.
 
-MacOS/Linux
 ```zsh
 pip install databricks-connect==15.4
 ```
