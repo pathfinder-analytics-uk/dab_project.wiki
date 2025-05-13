@@ -52,6 +52,6 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Coverage Reports](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Coverage-Reports)
 
 ### End to End CI/CD Workflows with DAB and GitHub
-
+* [Adding our Environment Dependencies in Requirements Text Files](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Adding-our-Environment-Dependencies-in-Requirements-Text-Files)
 
 
