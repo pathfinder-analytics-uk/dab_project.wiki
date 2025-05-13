@@ -45,6 +45,7 @@ Each page contains the code snippets used in the project files in the `dab_proje
 
 ### Local SparkSession Development and Unit Testing
 * [Local SparkSession](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Local-SparkSession)
+* [Introduction to Unit Testing with Pytest](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Introduction-to-Unit-Testing-with-Pytest)
 
 ### End to End CI/CD Workflows with DAB and GitHub
 
