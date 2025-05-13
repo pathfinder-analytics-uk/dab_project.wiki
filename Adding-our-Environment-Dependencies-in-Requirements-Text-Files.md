@@ -1,3 +1,18 @@
+### Commands
+
+#### Generating the requirements file for the pyspark environment
+First, activate the `.venv_pyspark` environment.
+Then type:
+```shell
+pip freeze > requirements-pyspark.txt
+``` 
+#### Generating the requirements file for the databricks connect environment
+First, activate the `.venv_dbc` environment.
+Then type:
+```shell
+pip freeze > requirements-dbc.txt
+``` 
+
 ### Project Code
 
 > ## requirements-pyspark.txt
