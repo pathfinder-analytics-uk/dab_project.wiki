@@ -48,5 +48,7 @@
 ## End to End CI/CD Workflows with DAB and GitHub
 * [Adding our Environment Dependencies in Requirements Text Files](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Adding-our-Environment-Dependencies-in-Requirements-Text-Files)
 * [Introduction to GitHub Actions](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Introduction-to-GitHub-Actions)
+* [Implementing the CI Workflow (Part 1)](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Implementing-the-CI-Workflow-(Part-1))
+
 
 
