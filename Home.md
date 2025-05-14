@@ -57,3 +57,4 @@ Each page contains the code snippets used in the project files in the `dab_proje
 * [Implementing the CI Workflow (Part 1)](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Implementing-the-CI-Workflow-(Part-1))
 * [Service Principal Set Up for Test Deployment](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Service-Principal-Set-Up-for-Test-Deployment)
 * [Service Principal Set Up for Prod Deployment](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Service-Principal-Set-Up-for-Prod-Deployment)
+* [Implementing the CD Workflow](https://github.com/pathfinder-analytics-uk/dab_project/wiki/Implementing-the-CD-Workflow)
